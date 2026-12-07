@@ -1,0 +1,1521 @@
+OpenShelf — zdroje obálek a čtenářských map
+
+Discworld Reading Order Guide 3.0
+Krzysztof K. Kietzman a Jakub Oleksów. Aktualizace Andrés Peña a Emmanuel Gabet, erb Diana Nock, náměty Joost Bruning, Herman Hiddema a Evgeny Pliss. Interaktivní zpracování pod stejnou licencí.
+https://commons.wikimedia.org/wiki/File:Discworld_Reading_Order_Guide_3.0_(cropped).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The Horus Heresy: Spoiler-Free Reading Order 3.0
+Black Librarium, 27. května 2021. Pořadí včetně Siege of Terra po Warhawk.
+https://hh-reading-order-app.firebaseapp.com/
+
+Obálky knižních, elektronických a zvukových vydání
+U společného vydání je uveden název knihy či sbírky na obálce.
+
+Povídky malostranské
+   Vydání: Povídky malostranské — Městská knihovna v Praze, 2020
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4535508
+   Obálka: https://www.obalkyknih.cz/file/cover/2544049/preview510
+   Autor ilustrace: Václav Jansa, sv. Mikuláš
+   Text: https://web2.mlp.cz/koweb/00/04/53/55/08/povidky_malostranske.epub
+
+Italské listy
+   Vydání: Italské listy — ARTiS – Michaela Dusíková, 2021
+   Zdroj: https://www.kosmas.cz/knihy/297482/italske-listy/
+   Obálka: https://obalky.kosmas.cz/ArticleCovers/297/482_bg.jpg
+   Text: https://web2.mlp.cz/koweb/00/03/34/75/36/italske_listy.epub
+
+Babička
+   Vydání: Babička — Městská knihovna v Praze, 2019
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4489807
+   Obálka: https://www.obalkyknih.cz/file/cover/2361612/preview510
+   Text: https://web2.mlp.cz/koweb/00/04/48/98/07/babicka.epub
+
+Povídky z jedné kapsy
+   Vydání: Povídky z jedné kapsy — Městská knihovna v Praze, 2018
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4345533
+   Obálka: https://www.obalkyknih.cz/file/cover/1914262/preview510
+   Text: https://web2.mlp.cz/koweb/00/04/34/55/33/povidky_z_jedne_kapsy.epub
+
+Kytice
+   Vydání: Kytice — Městská knihovna v Praze, 2020
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4534687
+   Obálka: https://www.obalkyknih.cz/file/cover/2546514/preview510
+   Text: https://web2.mlp.cz/koweb/00/04/53/46/87/kytice.pdf
+
+Anglické listy
+   Vydání: Anglické listy — Městská knihovna v Praze, 2018
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4345502
+   Obálka: https://www.obalkyknih.cz/file/cover/1914236/preview510
+   Autor ilustrace: Alena Kubíková
+   Text: https://web2.mlp.cz/koweb/00/04/34/55/02/anglicke_listy.epub
+
+Máj
+   Vydání: Máj — Městská knihovna v Praze, 2016
+   Zdroj: https://www.mlp.cz/cz/katalog/titul/4299819
+   Obálka: https://www.obalkyknih.cz/file/cover/1467461/preview510
+   Text: https://web2.mlp.cz/koweb/00/04/29/98/19/maj.pdf
+
+The Colour of Magic
+   Vydání: The Colour of Magic
+   Zdroj: https://terrypratchett.com/books/the-colour-of-magic/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Colour-of-magic.jpg?resize=657%2C1024&ssl=1
+
+The Light Fantastic
+   Vydání: The Light Fantastic
+   Zdroj: https://terrypratchett.com/books/the-light-fantastic/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-light-fantastic.jpg?resize=657%2C1024&ssl=1
+
+Equal Rites
+   Vydání: Equal Rites
+   Zdroj: https://terrypratchett.com/books/equal-rites/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Equal-Rites.jpg?resize=657%2C1024&ssl=1
+
+Mort
+   Vydání: Mort
+   Zdroj: https://terrypratchett.com/books/mort/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Mort.jpg?resize=657%2C1024&ssl=1
+
+Sourcery
+   Vydání: Sourcery
+   Zdroj: https://terrypratchett.com/books/sourcery/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Sourcery.jpg?resize=657%2C1024&ssl=1
+
+Wyrd Sisters
+   Vydání: Wyrd Sisters
+   Zdroj: https://terrypratchett.com/books/wyrd-sisters/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Wyrd-Sisters.jpg?resize=657%2C1024&ssl=1
+
+Pyramids
+   Vydání: Pyramids
+   Zdroj: https://terrypratchett.com/books/pyramids/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Pyramids.jpg?resize=654%2C1024&ssl=1
+
+Guards! Guards!
+   Vydání: Guards! Guards!
+   Zdroj: https://terrypratchett.com/books/guards-guards/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/03/Guards-Guards.jpg?resize=654%2C1024&ssl=1
+
+Eric
+   Vydání: Eric
+   Zdroj: https://terrypratchett.com/books/eric/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Eric.jpg?w=638&ssl=1
+
+Moving Pictures
+   Vydání: Moving Pictures
+   Zdroj: https://terrypratchett.com/books/moving-pictures/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Moving-Pictures.jpg?resize=657%2C1024&ssl=1
+
+Reaper Man
+   Vydání: Reaper Man
+   Zdroj: https://terrypratchett.com/books/reaper-man/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Reaper-Man.jpg?resize=657%2C1024&ssl=1
+
+Witches Abroad
+   Vydání: Witches Abroad
+   Zdroj: https://terrypratchett.com/books/witches-abroad/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Witches-Abroad.jpg?resize=657%2C1024&ssl=1
+
+Small Gods
+   Vydání: Small Gods
+   Zdroj: https://terrypratchett.com/books/small-gods/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Small-Gods.jpg?resize=656%2C1024&ssl=1
+
+Lords and Ladies
+   Vydání: Lords and Ladies
+   Zdroj: https://terrypratchett.com/books/lords-and-ladies/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Lords-and-Ladies.jpg?resize=657%2C1024&ssl=1
+
+Men at Arms
+   Vydání: Men at Arms
+   Zdroj: https://terrypratchett.com/books/men-at-arms/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Men-at-Arms.jpg?resize=657%2C1024&ssl=1
+
+Soul Music
+   Vydání: Soul Music
+   Zdroj: https://terrypratchett.com/books/soul-music/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Soul-Music.jpg?resize=657%2C1024&ssl=1
+
+Interesting Times
+   Vydání: Interesting Times
+   Zdroj: https://terrypratchett.com/books/interesting-times/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Interesting-Times.jpg?resize=657%2C1024&ssl=1
+
+Maskerade
+   Vydání: Maskerade
+   Zdroj: https://terrypratchett.com/books/maskerade/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Maskerade.jpg?resize=657%2C1024&ssl=1
+
+Feet of Clay
+   Vydání: Feet of Clay
+   Zdroj: https://terrypratchett.com/books/feet-of-clay/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Feet-of-Clay.jpg?resize=657%2C1024&ssl=1
+
+Hogfather
+   Vydání: Hogfather
+   Zdroj: https://terrypratchett.com/books/hogfather/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Hogfather.jpg?resize=674%2C1024&ssl=1
+
+Jingo
+   Vydání: Jingo
+   Zdroj: https://terrypratchett.com/books/jingo/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Jingo.jpg?resize=657%2C1024&ssl=1
+
+The Last Continent
+   Vydání: The Last Continent
+   Zdroj: https://terrypratchett.com/books/the-last-continent/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Last-Continent.jpg?resize=657%2C1024&ssl=1
+
+Carpe Jugulum
+   Vydání: Carpe Jugulum
+   Zdroj: https://terrypratchett.com/books/carpe-jugulum/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Carpe-Jugulum.jpg?resize=657%2C1024&ssl=1
+
+The Fifth Elephant
+   Vydání: The Fifth Elephant
+   Zdroj: https://terrypratchett.com/books/the-fifth-elephant/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Fifth-Elephant.jpg?resize=657%2C1024&ssl=1
+
+The Truth
+   Vydání: The Truth
+   Zdroj: https://terrypratchett.com/books/the-truth/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Truth.jpg?resize=657%2C1024&ssl=1
+
+Thief of Time
+   Vydání: Thief of Time
+   Zdroj: https://terrypratchett.com/books/thief-of-time/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/thief-of-time-1.jpg?resize=654%2C1024&ssl=1
+
+The Last Hero
+   Vydání: The Last Hero
+   Zdroj: https://terrypratchett.com/books/the-last-hero/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Last-Hero.jpg?resize=768%2C911&ssl=1
+
+The Amazing Maurice and His Educated Rodents
+   Vydání: The Amazing Maurice and His Educated Rodents
+   Zdroj: https://terrypratchett.com/books/the-amazing-maurice-and-his-educated-rodents/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Amazing-Maurice-and-his-Educated-Rodents-e1664308081644.jpg?resize=633%2C1024&ssl=1
+
+Night Watch
+   Vydání: Night Watch
+   Zdroj: https://terrypratchett.com/books/night-watch/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Night-Watch.jpg?resize=657%2C1024&ssl=1
+
+The Wee Free Men
+   Vydání: The Wee Free Men
+   Zdroj: https://terrypratchett.com/books/the-wee-free-men/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/wfm.jpg?resize=667%2C1024&ssl=1
+
+Monstrous Regiment
+   Vydání: Monstrous Regiment
+   Zdroj: https://terrypratchett.com/books/monstrous-regiment/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Monstrous-Regiment-copy.jpg?resize=657%2C1024&ssl=1
+
+A Hat Full of Sky
+   Vydání: A Hat Full of Sky
+   Zdroj: https://terrypratchett.com/books/a-hat-full-of-sky/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/81dhDbryZuL.jpg?resize=667%2C1024&ssl=1
+
+Going Postal
+   Vydání: Going Postal
+   Zdroj: https://terrypratchett.com/books/going-postal/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Going-Postal.jpg?w=321&ssl=1
+
+Thud!
+   Vydání: Thud!
+   Zdroj: https://terrypratchett.com/books/thud/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Thud.jpg?resize=657%2C1024&ssl=1
+
+Wintersmith
+   Vydání: Wintersmith
+   Zdroj: https://terrypratchett.com/books/wintersmith/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Wintersmith.jpg?resize=667%2C1024&ssl=1
+
+Making Money
+   Vydání: Making Money
+   Zdroj: https://terrypratchett.com/books/making-money/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Making-Money.jpg?resize=652%2C1024&ssl=1
+
+Unseen Academicals
+   Vydání: Unseen Academicals
+   Zdroj: https://terrypratchett.com/books/unseen-academicals/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Unseen-Academicals.jpg?resize=657%2C1024&ssl=1
+
+I Shall Wear Midnight
+   Vydání: I Shall Wear Midnight
+   Zdroj: https://terrypratchett.com/books/i-shall-wear-midnight/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/I-Shall-Wear-Midnight.jpg?resize=667%2C1024&ssl=1
+
+Snuff
+   Vydání: Snuff
+   Zdroj: https://terrypratchett.com/books/snuff/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Snuff.jpg?resize=656%2C1024&ssl=1
+
+Raising Steam
+   Vydání: Raising Steam
+   Zdroj: https://terrypratchett.com/books/raising-steam/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Raising-Steam.jpg?resize=659%2C1024&ssl=1
+
+The Shepherd’s Crown
+   Vydání: The Shepherd’s Crown
+   Zdroj: https://terrypratchett.com/books/the-shepherds-crown/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Shepherds-Crown.jpg?resize=664%2C1024&ssl=1
+
+Troll Bridge
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+Theatre of Cruelty
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+The Sea and Little Fishes
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+Nanny Ogg’s Cookbook
+   Vydání: Nanny Ogg’s Cookbook
+   Zdroj: https://terrypratchett.com/books/nanny-oggs-cookbook/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Nanny-Oggs-Cookbook.jpg?w=364&ssl=1
+
+The Science of Discworld
+   Vydání: The Science of Discworld
+   Zdroj: https://terrypratchett.com/books/the-science-of-discworld/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Science-of-Discworld.jpg?resize=652%2C1024&ssl=1
+
+Death and What Comes Next
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+The Science of Discworld II: The Globe
+   Vydání: The Science of Discworld II: The Globe
+   Zdroj: https://terrypratchett.com/books/science-of-discworld-2/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Science-of-Discworld-2.jpg?w=331&ssl=1
+
+A Collegiate Casting-Out of Devilish Devices
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+The Science of Discworld III: Darwin’s Watch
+   Vydání: The Science of Discworld III: Darwin’s Watch
+   Zdroj: https://terrypratchett.com/books/science-of-discworld-3/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-Science-of-Discworld-3.jpg?resize=652%2C1024&ssl=1
+
+Where’s My Cow?
+   Vydání: Where’s My Cow?
+   Zdroj: https://terrypratchett.com/books/wheres-my-cow/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Wheres-my-Cow.jpg?w=456&ssl=1
+
+Minutes of the Meeting to Form the Proposed Ankh-Morpork Federation of Scouts
+   Společné vydání: A Blink of the Screen
+   Zdroj: https://terrypratchett.com/books/blink-of-the-screen/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/A-Blink-of-the-Screen.jpg?resize=658%2C1024&ssl=1
+
+The World of Poo
+   Vydání: The World of Poo
+   Zdroj: https://terrypratchett.com/books/the-world-of-poo/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/The-World-of-Poo.jpg?resize=768%2C1005&ssl=1
+
+The Science of Discworld IV: Judgement Day
+   Vydání: The Science of Discworld IV: Judgement Day
+   Zdroj: https://terrypratchett.com/books/science-of-discworld-4/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Science-of-Discworld-4.jpg?resize=651%2C1024&ssl=1
+
+Mrs Bradshaw’s Handbook
+   Vydání: Mrs Bradshaw’s Handbook
+   Zdroj: https://terrypratchett.com/books/mrs-bradshaws-handbook/
+   Obálka: https://i0.wp.com/terrypratchett.com/management/wp-content/uploads/2021/05/Mrs-Bradshaws-Handbook.jpg?resize=768%2C1014&ssl=1
+
+Horus Rising
+   Vydání: Horus Rising
+   Zdroj: https://blexplorer.app/explore/publications/details/horus-rising
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/horus-rising.jpg
+
+False Gods
+   Vydání: False Gods
+   Zdroj: https://blexplorer.app/explore/publications/details/false-gods
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/false-gods.jpg
+
+Galaxy in Flames
+   Vydání: Galaxy in Flames
+   Zdroj: https://blexplorer.app/explore/publications/details/galaxy-in-flames
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/galaxy-in-flames.jpg
+
+The Flight of the Eisenstein
+   Vydání: The Flight of the Eisenstein
+   Zdroj: https://blexplorer.app/explore/publications/details/the-flight-of-the-eisenstein
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-flight-of-the-eisenstein.jpg
+
+Fulgrim
+   Vydání: Fulgrim
+   Zdroj: https://blexplorer.app/explore/publications/details/fulgrim
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/fulgrim.jpg
+
+Descent of Angels
+   Vydání: Descent of Angels
+   Zdroj: https://blexplorer.app/explore/publications/details/descent-of-angels
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/descent-of-angels.jpg
+
+Legion
+   Vydání: Legion
+   Zdroj: https://blexplorer.app/explore/publications/details/legion
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/legion.jpg
+
+Battle for the Abyss
+   Vydání: Battle for the Abyss
+   Zdroj: https://blexplorer.app/explore/publications/details/battle-for-the-abyss
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/battle-for-the-abyss.jpg
+
+Mechanicum
+   Vydání: Mechanicum
+   Zdroj: https://blexplorer.app/explore/publications/details/mechanicum
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/mechanicum.jpg
+
+Tales of Heresy
+   Vydání: Tales of Heresy
+   Zdroj: https://blexplorer.app/explore/publications/details/tales-of-heresy
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tales-of-heresy.jpg
+
+Fallen Angels
+   Vydání: Fallen Angels
+   Zdroj: https://blexplorer.app/explore/publications/details/fallen-angels
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/fallen-angels.jpg
+
+A Thousand Sons
+   Vydání: A Thousand Sons
+   Zdroj: https://blexplorer.app/explore/publications/details/a-thousand-sons
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/a-thousand-sons.jpg
+
+Nemesis
+   Vydání: Nemesis
+   Zdroj: https://blexplorer.app/explore/publications/details/nemesis
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/nemesis.jpg
+
+The First Heretic
+   Vydání: The First Heretic
+   Zdroj: https://blexplorer.app/explore/publications/details/the-first-heretic
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-first-heretic.jpg
+
+Prospero Burns
+   Vydání: Prospero Burns
+   Zdroj: https://blexplorer.app/explore/publications/details/prospero-burns
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/prospero-burns.jpg
+
+Age of Darkness
+   Vydání: Age of Darkness
+   Zdroj: https://blexplorer.app/explore/publications/details/age-of-darkness
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/age-of-darkness.jpg
+
+The Outcast Dead
+   Vydání: The Outcast Dead
+   Zdroj: https://blexplorer.app/explore/publications/details/the-outcast-dead
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-outcast-dead.jpg
+
+Deliverance Lost
+   Vydání: Deliverance Lost
+   Zdroj: https://blexplorer.app/explore/publications/details/deliverance-lost
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/deliverance-lost.jpg
+
+Know No Fear
+   Vydání: Know no Fear
+   Zdroj: https://blexplorer.app/explore/publications/details/know-no-fear
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/know-no-fear.jpg
+
+The Primarchs
+   Vydání: The Primarchs
+   Zdroj: https://blexplorer.app/explore/publications/details/the-primarchs
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-primarchs.jpg
+
+Fear to Tread
+   Vydání: Fear to Tread
+   Zdroj: https://blexplorer.app/explore/publications/details/fear-to-tread
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/fear-to-tread.jpg
+
+Shadows of Treachery
+   Vydání: Shadows of Treachery
+   Zdroj: https://blexplorer.app/explore/publications/details/shadows-of-treachery
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shadows-of-treachery.jpg
+
+Angel Exterminatus
+   Vydání: Angel Exterminatus
+   Zdroj: https://blexplorer.app/explore/publications/details/angel-exterminatus
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/angel-exterminatus.jpg
+
+Betrayer
+   Vydání: Betrayer
+   Zdroj: https://blexplorer.app/explore/publications/details/betrayer
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/betrayer.jpg
+
+Mark of Calth
+   Vydání: Mark of Calth
+   Zdroj: https://blexplorer.app/explore/publications/details/mark-of-calth
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/mark-of-calth.jpg
+
+Vulkan Lives
+   Vydání: Vulkan Lives
+   Zdroj: https://blexplorer.app/explore/publications/details/vulkan-lives
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/vulkan-lives.jpg
+
+The Unremembered Empire
+   Vydání: The Unremembered Empire
+   Zdroj: https://blexplorer.app/explore/publications/details/the-unremembered-empire
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-unremembered-empire.jpg
+
+Scars
+   Vydání: Scars
+   Zdroj: https://blexplorer.app/explore/publications/details/scars
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/scars.jpg
+
+Vengeful Spirit
+   Vydání: Vengeful Spirit
+   Zdroj: https://blexplorer.app/explore/publications/details/vengeful-spirit
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/vengeful-spirit.jpg
+
+The Damnation of Pythos
+   Vydání: The Damnation of Pythos
+   Zdroj: https://blexplorer.app/explore/publications/details/the-damnation-of-pythos
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-damnation-of-pythos.jpg
+
+Legacies of Betrayal
+   Vydání: Legacies of Betrayal
+   Zdroj: https://blexplorer.app/explore/publications/details/legacies-of-betrayal
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/legacies-of-betrayal.jpg
+
+Deathfire
+   Vydání: Deathfire
+   Zdroj: https://blexplorer.app/explore/publications/details/deathfire
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/deathfire.jpg
+
+War Without End
+   Vydání: War Without End
+   Zdroj: https://blexplorer.app/explore/publications/details/war-without-end
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/war-without-end.jpg
+
+Pharos
+   Vydání: Pharos
+   Zdroj: https://blexplorer.app/explore/publications/details/pharos
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/pharos.jpg
+
+Eye of Terra
+   Vydání: Eye of Terra
+   Zdroj: https://blexplorer.app/explore/publications/details/eye-of-terra
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/eye-of-terra.jpg
+
+The Path of Heaven
+   Vydání: The Path of Heaven
+   Zdroj: https://blexplorer.app/explore/publications/details/the-path-of-heaven
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-path-of-heaven.jpg
+
+The Silent War
+   Vydání: The Silent War
+   Zdroj: https://blexplorer.app/explore/publications/details/the-silent-war
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-silent-war.jpg
+
+Angels of Caliban
+   Vydání: Angels of Caliban
+   Zdroj: https://blexplorer.app/explore/publications/details/angels-of-caliban
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/angels-of-caliban.jpg
+
+Praetorian of Dorn
+   Vydání: Praetorian of Dorn
+   Zdroj: https://blexplorer.app/explore/publications/details/praetorian-of-dorn
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/praetorian-of-dorn.jpg
+
+Corax
+   Vydání: Corax
+   Zdroj: https://blexplorer.app/explore/publications/details/corax
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/corax.jpg
+
+The Master of Mankind
+   Vydání: The Master of Mankind
+   Zdroj: https://blexplorer.app/explore/publications/details/the-master-of-mankind
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-master-of-mankind.jpg
+
+Garro
+   Vydání: Garro
+   Zdroj: https://blexplorer.app/explore/publications/details/garro
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/garro.jpg
+
+Shattered Legions
+   Vydání: Shattered Legions
+   Zdroj: https://blexplorer.app/explore/publications/details/shattered-legions
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+The Crimson King
+   Vydání: The Crimson King
+   Zdroj: https://blexplorer.app/explore/publications/details/the-crimson-king
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-crimson-king.jpg
+
+Tallarn
+   Vydání: Tallarn
+   Zdroj: https://blexplorer.app/explore/publications/details/tallarn
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tallarn.jpg
+
+Ruinstorm
+   Vydání: Ruinstorm
+   Zdroj: https://blexplorer.app/explore/publications/details/ruinstorm
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ruinstorm.jpg
+
+Old Earth
+   Vydání: Old Earth
+   Zdroj: https://blexplorer.app/explore/publications/details/old-earth
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/old-earth.jpg
+
+The Burden of Loyalty
+   Vydání: The Burden of Loyalty
+   Zdroj: https://blexplorer.app/explore/publications/details/the-burden-of-loyalty
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-burden-of-loyalty.jpg
+
+Wolfsbane
+   Vydání: Wolfsbane
+   Zdroj: https://blexplorer.app/explore/publications/details/wolfsbane
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolfsbane.jpg
+
+Born of Flame
+   Vydání: Born of Flame
+   Zdroj: https://blexplorer.app/explore/publications/details/born-of-flame
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/born-of-flame.jpg
+
+Slaves to Darkness
+   Vydání: Slaves to Darkness
+   Zdroj: https://blexplorer.app/explore/publications/details/slaves-to-darkness
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/slaves-to-darkness.jpg
+
+Heralds of the Siege
+   Vydání: Heralds of the Siege
+   Zdroj: https://blexplorer.app/explore/publications/details/heralds-of-the-siege
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/heralds-of-the-siege.jpg
+
+Titandeath
+   Vydání: Titandeath
+   Zdroj: https://blexplorer.app/explore/publications/details/titandeath
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/titandeath.jpg
+
+The Buried Dagger
+   Vydání: The Buried Dagger
+   Zdroj: https://blexplorer.app/explore/publications/details/the-buried-dagger
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-buried-dagger.jpg
+
+The Solar War
+   Vydání: The Solar War
+   Zdroj: https://blexplorer.app/explore/publications/details/the-solar-war
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-solar-war.jpg
+
+The Lost and the Damned
+   Vydání: The Lost and the Damned
+   Zdroj: https://blexplorer.app/explore/publications/details/the-lost-and-the-damned
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-lost-and-the-damned.jpg
+
+The First Wall
+   Vydání: The First Wall
+   Zdroj: https://blexplorer.app/explore/publications/details/the-first-wall
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-first-wall.jpg
+
+Saturnine
+   Vydání: Saturnine
+   Zdroj: https://blexplorer.app/explore/publications/details/saturnine
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/saturnine.jpg
+
+Mortis
+   Vydání: Mortis
+   Zdroj: https://blexplorer.app/explore/publications/details/mortis
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/mortis.jpg
+
+Warhawk
+   Vydání: Warhawk
+   Zdroj: https://blexplorer.app/explore/publications/details/warhawk
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/warhawk.jpg
+
+The Wolf of Ash and Fire
+   Vydání: The Wolf of Ash and Fire
+   Zdroj: https://blexplorer.app/explore/stories/details/the-wolf-of-ash-and-fire
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-wolf-of-ash-and-fire.jpg
+
+The Kaban Project
+   Vydání: The Kaban Project
+   Zdroj: https://blexplorer.app/explore/stories/details/the-kaban-project
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-kaban-project.jpg
+
+Prologue to Nikaea
+   Vydání: Prologue to Nikaea
+   Zdroj: https://blexplorer.app/explore/publications/details/prologue-to-nikaea
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/prologue-to-nikaea.jpg
+
+The Final Compliance of Sixty-Three Fourteen
+   Vydání: The Final Compliance of Sixty-Three Fourteen
+   Zdroj: https://blexplorer.app/explore/stories/details/the-final-compliance-of-sixty-three-fourteen
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-final-compliance-of-sixty-three-fourteen.jpg
+
+Death of a Silversmith
+   Vydání: Death of a Silversmith
+   Zdroj: https://blexplorer.app/explore/stories/details/death-of-a-silversmith
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/death-of-a-silversmith.jpg
+
+Lord of the Red Sands
+   Vydání: Lord of the Red Sands
+   Zdroj: https://blexplorer.app/explore/stories/details/lord-of-the-red-sands
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/lord-of-the-red-sands.jpg
+
+The Last Church
+   Vydání: The Last Church
+   Zdroj: https://blexplorer.app/explore/stories/details/the-last-church
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-last-church-audio.jpg
+
+Into Exile
+   Vydání: Into Exile
+   Zdroj: https://blexplorer.app/explore/stories/details/into-exile
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/into-exile.jpg
+
+Vorax
+   Vydání: Vorax
+   Zdroj: https://blexplorer.app/explore/stories/details/vorax
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/vorax.jpg
+
+Cybernetica
+   Vydání: Cybernetica
+   Zdroj: https://blexplorer.app/explore/stories/details/cybernetica
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/cybernetica.jpg
+
+The Lightning Hall
+   Vydání: The Lightning Hall
+   Zdroj: https://blexplorer.app/explore/publications/details/the-lightning-hall
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-lightning-hall.jpg
+
+The Last Remembrancer
+   Vydání: The Last Remembrancer
+   Zdroj: https://blexplorer.app/explore/stories/details/the-last-remembrancer
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-last-remembrancer.jpg
+
+The Dark King
+   Vydání: The Dark King
+   Zdroj: https://blexplorer.app/explore/stories/details/the-dark-king
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-dark-king-audio.jpg
+
+Myriad
+   Vydání: Myriad
+   Zdroj: https://blexplorer.app/explore/stories/details/myriad
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/myriad.jpg
+
+Rebirth
+   Vydání: Rebirth
+   Zdroj: https://blexplorer.app/explore/stories/details/rebirth
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/rebirth.jpg
+
+Wolf at the Door
+   Vydání: Wolf at the Door
+   Zdroj: https://blexplorer.app/explore/stories/details/wolf-at-the-door
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolf-at-the-door-audio.jpg
+
+Howl of the Hearthworld
+   Vydání: Howl of the Hearthworld
+   Zdroj: https://blexplorer.app/explore/stories/details/howl-of-the-hearthworld
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/howl-of-the-hearthworld.jpg
+
+The Voice
+   Vydání: The Voice
+   Zdroj: https://blexplorer.app/explore/stories/details/the-voice
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-voice-audio.jpg
+
+The Phoenician
+   Vydání: The Phoenician
+   Zdroj: https://blexplorer.app/explore/stories/details/the-phoenician
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-phoenician.jpg
+
+Raven's Flight
+   Vydání: Raven's Flight
+   Zdroj: https://blexplorer.app/explore/stories/details/ravens-flight
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ravens-flight-audio.jpg
+
+Massacre
+   Vydání: Massacre
+   Zdroj: https://blexplorer.app/explore/stories/details/massacre
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/massacre.jpg
+
+Veritas Ferrum
+   Vydání: Veritas Ferrum
+   Zdroj: https://blexplorer.app/explore/stories/details/veritas-ferrum
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/veritas-ferrum-audio.jpg
+
+Strike and Fade
+   Vydání: Strike and Fade
+   Zdroj: https://blexplorer.app/explore/stories/details/strike-and-fade
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/strike-and-fade-audio.jpg
+
+The Lightning Tower
+   Vydání: The Lightning Tower
+   Zdroj: https://blexplorer.app/explore/stories/details/the-lightning-tower
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-lightning-tower.jpg
+
+The Thirteenth Wolf
+   Vydání: The Thirteenth Wolf
+   Zdroj: https://blexplorer.app/explore/stories/details/the-thirteenth-wolf
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-thirteenth-wolf-audio.jpg
+
+Brotherhood of the Storm
+   Vydání: Brotherhood of the Storm
+   Zdroj: https://blexplorer.app/explore/stories/details/brotherhood-of-the-storm
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/brotherhood-of-the-storm.jpg
+
+Ghosts Speak Not
+   Společné vydání: Ghosts Speak Not & Patience
+   Zdroj: https://blexplorer.app/explore/stories/details/ghosts-speak-not
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ghosts-speak-not-and-patience.jpg
+
+Riven
+   Vydání: Riven
+   Zdroj: https://blexplorer.app/explore/stories/details/riven
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/riven.jpg
+
+The Reflection Crack'd
+   Vydání: The Reflection Crack'd
+   Zdroj: https://blexplorer.app/explore/stories/details/the-reflection-crackd
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-reflection-crackd.jpg
+
+Kryptos
+   Vydání: Kryptos
+   Zdroj: https://blexplorer.app/explore/stories/details/kryptos
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/kryptos.jpg
+
+The Harrowing
+   Vydání: The Harrowing
+   Zdroj: https://blexplorer.app/explore/stories/details/the-harrowing
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-harrowing.jpg
+
+The Noose
+   Společné vydání: Shattered Legions
+   Zdroj: https://www.blacklibrary.com/all-products/hh-shattered-legions-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+Deeds Endure
+   Společné vydání: Shattered Legions
+   Zdroj: https://www.blacklibrary.com/all-products/hh-shattered-legions-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+Army of One
+   Vydání: Army of One
+   Zdroj: https://blexplorer.app/explore/stories/details/army-of-one
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/army-of-one.jpg
+
+Promethean Sun
+   Vydání: Promethean Sun
+   Zdroj: https://blexplorer.app/explore/stories/details/promethean-sun
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/promethean-sun.jpg
+
+The Crimson Fist
+   Vydání: The Crimson Fist
+   Zdroj: https://blexplorer.app/explore/stories/details/the-crimson-fist
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-crimson-fist-audio.jpg
+
+Champion of Oaths
+   Společné vydání: Lupercal's War
+   Zdroj: https://blexplorer.app/explore/stories/details/champion-of-oaths
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/lupercals-war.jpg
+
+Gunsight
+   Vydání: Gunsight
+   Zdroj: https://blexplorer.app/explore/stories/details/gunsight
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/gunsight.jpg
+
+The Serpent's Dance
+   Vydání: The Serpent's Dance
+   Zdroj: https://blexplorer.app/explore/publications/details/the-serpents-dance
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-serpents-dance.jpg
+
+Patience
+   Společné vydání: Ghosts Speak Not & Patience
+   Zdroj: https://blexplorer.app/explore/stories/details/patience
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ghosts-speak-not-and-patience.jpg
+
+Child of Night
+   Vydání: Child of Night
+   Zdroj: https://blexplorer.app/explore/stories/details/child-of-night
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/child-of-night.jpg
+
+The Keys of Hel
+   Společné vydání: Shattered Legions
+   Zdroj: https://www.blacklibrary.com/all-products/hh-shattered-legions-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+The Face of Treachery
+   Vydání: The Face of Treachery
+   Zdroj: https://blexplorer.app/explore/stories/details/the-face-of-treachery
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-face-of-treachery.jpg
+
+Call of the Lion
+   Vydání: Call of the Lion
+   Zdroj: https://blexplorer.app/explore/stories/details/call-of-the-lion
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/call-of-the-lion-audio.jpg
+
+Forgotten Sons
+   Vydání: Forgotten Sons
+   Zdroj: https://blexplorer.app/explore/stories/details/forgotten-sons
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/forgotten-sons.jpg
+
+Feat of Iron
+   Vydání: Feat of Iron
+   Zdroj: https://blexplorer.app/explore/stories/details/feat-of-iron
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/feat-of-iron.jpg
+
+Artefacts
+   Vydání: Artefacts
+   Zdroj: https://blexplorer.app/explore/stories/details/artefacts
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/artefacts.jpg
+
+Embers of Extinction
+   Vydání: Embers of Extinction
+   Zdroj: https://blexplorer.app/explore/publications/details/embers-of-extinction
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/embers-of-extinction.jpg
+
+Blood Games
+   Vydání: Blood Games
+   Zdroj: https://blexplorer.app/explore/stories/details/blood-games
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/blood-games-audio.jpg
+
+Thief of Revelations
+   Vydání: Thief of Revelations
+   Zdroj: https://blexplorer.app/explore/stories/details/thief-of-revelations
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/thief-of-revelations-audio.jpg
+
+Wolf King
+   Vydání: Wolf King
+   Zdroj: https://blexplorer.app/explore/stories/details/wolf-king
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolf-king.jpg
+
+The Divine Word
+   Vydání: The Divine Word
+   Zdroj: https://blexplorer.app/explore/stories/details/the-divine-word
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-divine-word.jpg
+
+Serpent
+   Vydání: Serpent
+   Zdroj: https://blexplorer.app/explore/stories/details/serpent
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/serpent-audio.jpg
+
+The Gates of Terra
+   Vydání: The Gates of Terra
+   Zdroj: https://blexplorer.app/explore/stories/details/the-gates-of-terra
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-gates-of-terra.jpg
+
+Scorched Earth
+   Vydání: Scorched Earth
+   Zdroj: https://blexplorer.app/explore/stories/details/scorched-earth
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/scorched-earth.jpg
+
+Lone Wolf
+   Vydání: Bjorn: Lone Wolf
+   Zdroj: https://blexplorer.app/explore/stories/details/bjorn-lone-wolf
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/bjorn-lone-wolf.jpg
+
+The Watcher
+   Vydání: The Watcher
+   Zdroj: https://blexplorer.app/explore/stories/details/the-watcher
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-watcher.jpg
+
+Black Oculus
+   Vydání: Black Oculus
+   Zdroj: https://blexplorer.app/explore/stories/details/black-oculus
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/black-oculus.jpg
+
+Imperfect
+   Vydání: Imperfect
+   Zdroj: https://blexplorer.app/explore/stories/details/imperfect
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/imperfect.jpg
+
+Dark Compliance
+   Vydání: Dark Compliance
+   Zdroj: https://blexplorer.app/explore/stories/details/dark-compliance
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/dark-compliance-audio.jpg
+
+Sermon of Exodus
+   Společné vydání: War Without End
+   Zdroj: https://www.blacklibrary.com/the-horus-heresy/HH-Novel-Series/hh-war-without-end-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/war-without-end.jpg
+
+Unforged
+   Společné vydání: Shattered Legions
+   Zdroj: https://www.blacklibrary.com/all-products/hh-shattered-legions-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+Aurelian
+   Vydání: Aurelian
+   Zdroj: https://blexplorer.app/explore/stories/details/aurelian
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/aurelian.jpg
+
+Scions of the Storm
+   Vydání: Scions of the Storm
+   Zdroj: https://blexplorer.app/explore/stories/details/scions-of-the-storm
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/scions-of-the-storm-audio.jpg
+
+Brotherhood of the Moon
+   Vydání: Brotherhood of the Moon
+   Zdroj: https://blexplorer.app/explore/stories/details/brotherhood-of-the-moon
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/brotherhood-of-the-moon.jpg
+
+Allegiance
+   Vydání: Allegiance
+   Zdroj: https://blexplorer.app/explore/stories/details/allegiance
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/allegiance.jpg
+
+Daemonology
+   Vydání: Daemonology
+   Zdroj: https://blexplorer.app/explore/stories/details/daemonology
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/daemonology.jpg
+
+Wolf's Claw
+   Vydání: Wolf's Claw
+   Zdroj: https://blexplorer.app/explore/stories/details/wolfs-claw
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolfs-claw-audio.jpg
+
+Chirurgeon
+   Vydání: Chirurgeon
+   Zdroj: https://blexplorer.app/explore/stories/details/chirurgeon
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/chirurgeon.jpg
+
+The Shadowmasters
+   Vydání: The Shadowmasters
+   Zdroj: https://blexplorer.app/explore/stories/details/the-shadowmasters
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-shadowmasters-audio.jpg
+
+Savage Weapons
+   Vydání: Savage Weapons
+   Zdroj: https://blexplorer.app/explore/stories/details/savage-weapons
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/savage-weapons.jpg
+
+The Iron Within
+   Vydání: The Iron Within
+   Zdroj: https://blexplorer.app/explore/stories/details/the-iron-within
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-iron-within.jpg
+
+Unspoken
+   Společné vydání: Shattered Legions
+   Zdroj: https://www.blacklibrary.com/all-products/hh-shattered-legions-ebook.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+Liar's Due
+   Vydání: Liar's Due
+   Zdroj: https://blexplorer.app/explore/stories/details/liars-due
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/liars-due.jpg
+
+Hubris of Monarchia
+   Vydání: Hubris of Monarchia
+   Zdroj: https://blexplorer.app/explore/publications/details/hubris-of-monarchia
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/hubris-of-monarchia-audio.jpg
+
+After Desh'ea
+   Vydání: After Desh'ea
+   Zdroj: https://blexplorer.app/explore/stories/details/after-deshea
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/after-deshea-audio.jpg
+
+Butcher's Nails
+   Vydání: Butcher's Nails
+   Zdroj: https://blexplorer.app/explore/stories/details/butchers-nails
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/butchers-nails-audio.jpg
+
+Honour to the Dead
+   Vydání: Honour to the Dead
+   Zdroj: https://blexplorer.app/explore/stories/details/honour-to-the-dead
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/honour-to-the-dead.jpg
+
+Rules of Engagement
+   Vydání: Rules of Engagement
+   Zdroj: https://blexplorer.app/explore/stories/details/rules-of-engagement
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/rules-of-engagement.jpg
+
+Macragge's Honour
+   Vydání: Macragge's Honour
+   Zdroj: https://blexplorer.app/explore/publications/details/macragges-honour
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/macragges-honour.jpg
+
+The Purge
+   Vydání: The Purge
+   Zdroj: https://blexplorer.app/explore/stories/details/the-purge
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-purge.jpg
+
+Lost Sons
+   Vydání: Lost Sons
+   Zdroj: https://blexplorer.app/explore/stories/details/lost-sons
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/lost-sons.jpg
+
+Grey Angel
+   Vydání: Grey Angel
+   Zdroj: https://blexplorer.app/explore/stories/details/grey-angel
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/grey-angel.jpg
+
+All That Remains
+   Vydání: All That Remains
+   Zdroj: https://blexplorer.app/explore/stories/details/all-that-remains
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/all-that-remains.jpg
+
+The Chamber at the End of Memory
+   Společné vydání: Scions of the Emperor
+   Zdroj: https://blexplorer.app/explore/stories/details/the-chamber-at-the-end-of-memory
+   Vydavatel: https://www.blacklibrary.com/all-products/scions-of-the-emperor-ebook-2020.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/scions-of-the-emperor.jpg
+
+Soulforge
+   Vydání: Corax: Soulforge
+   Zdroj: https://blexplorer.app/explore/stories/details/corax-soulforge
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/corax-soulforge.jpg
+
+The Lion
+   Vydání: The Lion
+   Zdroj: https://blexplorer.app/explore/stories/details/the-lion
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-lion.jpg
+
+Children of Sicarus
+   Vydání: Children of Sicarus
+   Zdroj: https://blexplorer.app/explore/stories/details/children-of-sicarus
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/children-of-sicarus-audio.jpg
+
+Templar
+   Vydání: Templar
+   Zdroj: https://blexplorer.app/explore/stories/details/templar
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/templar.jpg
+
+The Serpent Beneath
+   Vydání: The Serpent Beneath
+   Zdroj: https://blexplorer.app/explore/stories/details/the-serpent-beneath
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-serpent-beneath.jpg
+
+Little Horus
+   Vydání: Little Horus
+   Zdroj: https://blexplorer.app/explore/stories/details/little-horus
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/little-horus.jpg
+
+Luna Mendax
+   Vydání: Luna Mendax
+   Zdroj: https://blexplorer.app/explore/stories/details/luna-mendax
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/luna-mendax.jpg
+
+Raptor
+   Vydání: Raptor
+   Zdroj: https://blexplorer.app/explore/stories/details/raptor
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/raptor-audio.jpg
+
+By the Lion's Command
+   Vydání: By the Lion's Command
+   Zdroj: https://blexplorer.app/explore/stories/details/by-the-lions-command
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/by-the-lions-command.jpg
+
+Prince of Crows
+   Vydání: Prince of Crows
+   Zdroj: https://blexplorer.app/explore/stories/details/prince-of-crows
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/prince-of-crows.jpg
+
+Ironfire
+   Vydání: Ironfire
+   Zdroj: https://blexplorer.app/explore/stories/details/ironfire
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ironfire.jpg
+
+The Ember Wolves
+   Vydání: The Ember Wolves
+   Zdroj: https://blexplorer.app/explore/stories/details/the-ember-wolves
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-ember-wolves.jpg
+
+Inheritor
+   Vydání: Inheritor
+   Zdroj: https://blexplorer.app/explore/stories/details/inheritor
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/inheritor.jpg
+
+The Eightfold Path
+   Vydání: Khârn: The Eightfold Path
+   Zdroj: https://blexplorer.app/explore/stories/details/the-eightfold-path
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/kharn-the-eightfold-path-audio.jpg
+
+Heart of the Conqueror
+   Vydání: Heart of the Conqueror
+   Zdroj: https://blexplorer.app/explore/stories/details/heart-of-the-conqueror
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/heart-of-the-conqueror.jpg
+
+The Revelation of the Word
+   Vydání: The Revelation of the Word
+   Zdroj: https://blexplorer.app/explore/publications/details/the-revelation-of-the-word
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-revelation-of-the-word-audio.jpg
+
+Ravenlord
+   Vydání: Ravenlord
+   Zdroj: https://blexplorer.app/explore/stories/details/ravenlord
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ravenlord.jpg
+
+Guardian of Order
+   Vydání: Cypher: Guardian of Order
+   Zdroj: https://blexplorer.app/explore/stories/details/guardian-of-order
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/cypher-guardian-of-order-audio.jpg
+
+Master of the First
+   Vydání: Master of the First
+   Zdroj: https://blexplorer.app/explore/stories/details/master-of-the-first
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/master-of-the-first.jpg
+
+The Long Night
+   Vydání: The Long Night
+   Zdroj: https://blexplorer.app/explore/stories/details/the-long-night
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-long-night.jpg
+
+Warmaster
+   Vydání: Warmaster
+   Zdroj: https://blexplorer.app/explore/stories/details/warmaster
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/warmaster-audio.jpg
+
+Prince of Blood
+   Společné vydání: Sons of the Emperor
+   Zdroj: https://blexplorer.app/explore/stories/details/prince-of-blood
+   Vydavatel: https://www.blacklibrary.com/the-horus-heresy/novels/sons-of-the-emperor-eng-2019.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/sons-of-the-emperor.jpg
+
+Lucius, the Eternal Blade
+   Vydání: Lucius: The Eternal Blademaster
+   Zdroj: https://blexplorer.app/explore/stories/details/the-eternal-blademaster
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/lucius-the-eternal-blademaster-audio.jpg
+
+Wolf Hunt
+   Vydání: Wolf Hunt
+   Zdroj: https://blexplorer.app/explore/stories/details/wolf-hunt
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolf-hunt.jpg
+
+The Devine Adoratrice
+   Vydání: The Devine Adoratrice
+   Zdroj: https://blexplorer.app/explore/stories/details/the-devine-adoratrice
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-devine-adoratrice.jpg
+
+Tallarn: Executioner
+   Vydání: Tallarn: Executioner
+   Zdroj: https://blexplorer.app/explore/stories/details/tallarn-executioner
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tallarn-executioner.jpg
+
+The Value of Fear
+   Vydání: The Value of Fear
+   Zdroj: https://blexplorer.app/explore/stories/details/the-value-of-fear
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-value-of-fear.jpg
+
+The Honoured
+   Vydání: The Honoured
+   Zdroj: https://blexplorer.app/explore/publications/details/the-honoured
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-honoured.jpg
+
+A Rose Watered with Blood
+   Vydání: A Rose Watered with Blood
+   Zdroj: https://blexplorer.app/explore/publications/details/a-rose-watered-with-blood
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/a-rose-watered-with-blood.jpg
+
+Hands of the Emperor
+   Vydání: Hands of the Emperor
+   Zdroj: https://blexplorer.app/explore/stories/details/hands-of-the-emperor
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/hands-of-the-emperor.jpg
+
+The Eagle's Talon
+   Vydání: The Eagle's Talon
+   Zdroj: https://blexplorer.app/explore/stories/details/the-eagles-talon
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-eagles-talon.jpg
+
+Tallarn: Siren
+   Vydání: Tallarn: Siren
+   Zdroj: https://blexplorer.app/explore/stories/details/tallarn-siren
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tallarn-siren.jpg
+
+Tallarn: Witness
+   Vydání: Tallarn: Witness
+   Zdroj: https://blexplorer.app/explore/stories/details/tallarn-witness
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tallarn-witness.jpg
+
+Weregeld
+   Společné vydání: Corax
+   Zdroj: https://blexplorer.app/explore/stories/details/weregeld
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/corax.jpg
+
+Virtues of the Sons
+   Vydání: Virtues of the Sons
+   Zdroj: https://blexplorer.app/explore/stories/details/virtues-of-the-sons
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/virtues-of-the-sons.jpg
+
+The Unburdened
+   Vydání: The Unburdened
+   Zdroj: https://blexplorer.app/explore/publications/details/the-unburdened
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-unburdened.jpg
+
+The Sigillite
+   Vydání: The Sigillite
+   Zdroj: https://blexplorer.app/explore/stories/details/the-sigillite
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-sigillite.jpg
+
+Iron Corpses
+   Vydání: Iron Corpses
+   Zdroj: https://blexplorer.app/explore/stories/details/iron-corpses
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/iron-corpses.jpg
+
+Tallarn: Ironclad
+   Vydání: Tallarn: Ironclad
+   Zdroj: https://blexplorer.app/explore/stories/details/tallarn-ironclad
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/tallarn-ironclad.jpg
+
+The Grey Raven
+   Vydání: The Grey Raven
+   Zdroj: https://blexplorer.app/explore/stories/details/the-grey-raven
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-grey-raven.jpg
+
+Sins of the Father
+   Vydání: Sins of the Father
+   Zdroj: https://blexplorer.app/explore/stories/details/sins-of-the-father
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/sins-of-the-father.jpg
+
+Hunter's Moon
+   Vydání: Hunter's Moon
+   Zdroj: https://blexplorer.app/explore/stories/details/hunters-moon
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/hunters-moon-audio.jpg
+
+Censure
+   Vydání: Censure
+   Zdroj: https://blexplorer.app/explore/stories/details/censure
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/censure.jpg
+
+Abyssal
+   Vydání: Abyssal
+   Zdroj: https://blexplorer.app/explore/publications/details/abyssal
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/abyssal.jpg
+
+Morningstar
+   Vydání: Morningstar
+   Zdroj: https://blexplorer.app/explore/publications/details/morningstar
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/morningstar-audio.jpg
+
+Blackshield
+   Vydání: Blackshield
+   Zdroj: https://blexplorer.app/explore/stories/details/blackshield
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/blackshield.jpg
+
+Wolf Mother
+   Vydání: Wolf Mother
+   Zdroj: https://blexplorer.app/explore/stories/details/wolf-mother
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/wolf-mother.jpg
+
+Twisted
+   Vydání: Twisted
+   Zdroj: https://blexplorer.app/explore/stories/details/twisted
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/twisted.jpg
+
+Herald of Sanguinius
+   Vydání: The Herald of Sanguinius
+   Zdroj: https://blexplorer.app/explore/stories/details/the-herald-of-sanguinius
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-herald-of-sanguinius.jpg
+
+A Safe and Shadowed Place
+   Vydání: A Safe and Shadowed Place
+   Zdroj: https://blexplorer.app/explore/stories/details/a-safe-and-shadowed-place
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/a-safe-and-shadowed-place.jpg
+
+The Heart of the Pharos
+   Vydání: The Heart of the Pharos
+   Zdroj: https://blexplorer.app/explore/stories/details/the-heart-of-the-pharos
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-heart-of-the-pharos-audio.jpg
+
+The Laurel of Defiance
+   Vydání: The Laurel of Defiance
+   Zdroj: https://blexplorer.app/explore/stories/details/the-laurel-of-defiance
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-laurel-of-defiance.jpg
+
+Red-Marked
+   Vydání: Red-Marked
+   Zdroj: https://blexplorer.app/explore/stories/details/red-marked
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/red-marked-audio.jpg
+
+Perpetual
+   Vydání: Perpetual
+   Zdroj: https://blexplorer.app/explore/stories/details/perpetual
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/perpetual-audio.jpg
+
+Duty Waits
+   Vydání: Duty Waits
+   Zdroj: https://blexplorer.app/explore/stories/details/duty-waits
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/duty-waits.jpg
+
+Restorer
+   Vydání: Restorer
+   Zdroj: https://blexplorer.app/explore/publications/details/restorer
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/restorer.jpg
+
+The Last Council
+   Vydání: The Last Council
+   Zdroj: https://blexplorer.app/explore/publications/details/the-last-council
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-last-council.jpg
+
+The Last Son of Prospero
+   Vydání: The Last Son of Prospero
+   Zdroj: https://blexplorer.app/explore/stories/details/the-last-son-of-prospero
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-last-son-of-prospero.jpg
+
+The Soul, Severed
+   Vydání: The Soul, Severed
+   Zdroj: https://blexplorer.app/explore/stories/details/the-soul-severed
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-soul-severed-audio.jpg
+
+Old Wounds, New Scars
+   Vydání: Old Wounds, New Scars
+   Zdroj: https://blexplorer.app/explore/publications/details/old-wounds-new-scars
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/old-wounds-new-scars.jpg
+
+Two Metaphysical Blades
+   Vydání: Two Metaphysical Blades
+   Zdroj: https://blexplorer.app/explore/publications/details/two-metaphysical-blades
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/two-metaphysical-blades.jpg
+
+Stratagem
+   Vydání: Stratagem
+   Zdroj: https://blexplorer.app/explore/stories/details/stratagem
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/stratagem.jpg
+
+Now Peals Midnight
+   Vydání: Now Peals Midnight
+   Zdroj: https://blexplorer.app/explore/stories/details/now-peals-midnight
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/now-peals-midnight.jpg
+
+The Painted Count
+   Vydání: The Painted Count
+   Zdroj: https://blexplorer.app/explore/stories/details/the-painted-count
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-painted-count.jpg
+
+Nightfane
+   Vydání: Nightfane
+   Zdroj: https://blexplorer.app/explore/publications/details/nightfane
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/nightfane-audio.jpg
+
+Ordo Sinister
+   Vydání: Ordo Sinister
+   Zdroj: https://blexplorer.app/explore/stories/details/ordo-sinister
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/ordo-sinister.jpg
+
+Bringer of Sorrow
+   Vydání: Bringer of Sorrow
+   Zdroj: https://blexplorer.app/explore/publications/details/bringer-of-sorrow
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/bringer-of-sorrow.jpg
+
+Magisterium
+   Vydání: Magisterium
+   Zdroj: https://blexplorer.app/explore/stories/details/magisterium
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/magisterium.jpg
+
+Valerius
+   Vydání: Valerius
+   Zdroj: https://blexplorer.app/explore/stories/details/valerius
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/valerius-audio.jpg
+
+Immortal Duty
+   Vydání: Immortal Duty
+   Zdroj: https://blexplorer.app/explore/stories/details/immortal-duty
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/immortal-duty.jpg
+
+Meduson
+   Vydání: Meduson
+   Zdroj: https://blexplorer.app/explore/stories/details/meduson
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/meduson.jpg
+
+Dreams of Unity
+   Vydání: Dreams of Unity
+   Zdroj: https://blexplorer.app/explore/stories/details/dreams-of-unity
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/dreams-of-unity.jpg
+
+The Binary Succession
+   Vydání: The Binary Succession
+   Zdroj: https://blexplorer.app/explore/stories/details/the-binary-succession
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-binary-succession-audio.jpg
+
+The Board Is Set
+   Vydání: The Board Is Set
+   Zdroj: https://blexplorer.app/explore/stories/details/the-board-is-set
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-board-is-set.jpg
+
+The Atonement of Fire
+   Vydání: The Atonement of Fire
+   Zdroj: https://blexplorer.app/explore/publications/details/the-atonement-of-fire
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-atonement-of-fire.jpg
+
+Luther: First of the Fallen
+   Vydání: Luther: First of the Fallen
+   Zdroj: https://blexplorer.app/explore/publications/details/luther-first-of-the-fallen
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/luther-first-of-the-fallen.jpg
+
+Sons of the Forge
+   Vydání: Sons of the Forge
+   Zdroj: https://blexplorer.app/explore/stories/details/sons-of-the-forge
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/sons-of-the-forge.jpg
+
+Grey Talon
+   Vydání: Grey Talon
+   Zdroj: https://blexplorer.app/explore/stories/details/grey-talon
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/grey-talon-audio.jpg
+
+Lantern's Light
+   Vydání: Lantern's Light
+   Zdroj: https://blexplorer.app/explore/publications/details/lanterns-light
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/lanterns-light.jpg
+
+Spear of Ultramar
+   Vydání: Spear of Ultramar
+   Zdroj: https://blexplorer.app/explore/publications/details/spear-of-ultramar
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/spear-of-ultramar.jpg
+
+Dreadwing
+   Vydání: Dreadwing
+   Zdroj: https://blexplorer.app/explore/publications/details/dreadwing
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/dreadwing.jpg
+
+Exocytosis
+   Vydání: Exocytosis
+   Zdroj: https://blexplorer.app/explore/stories/details/exocytosis
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/exocytosis.jpg
+
+The Hand Elect
+   Společné vydání: Shattered Legions
+   Zdroj: https://blexplorer.app/explore/stories/details/hand-elect
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/shattered-legions.jpg
+
+The Either
+   Vydání: The Either
+   Zdroj: https://blexplorer.app/explore/stories/details/the-either
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-either-audio.jpg
+
+Misbegotten
+   Společné vydání: Sons of the Emperor
+   Zdroj: https://blexplorer.app/explore/stories/details/misbegotten
+   Vydavatel: https://www.blacklibrary.com/the-horus-heresy/novels/sons-of-the-emperor-eng-2019.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/sons-of-the-emperor.jpg
+
+Distant Echoes of Old Night
+   Vydání: Distant Echoes of Old Night
+   Zdroj: https://blexplorer.app/explore/stories/details/distant-echoes-of-old-night
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/distant-echoes-of-old-night.jpg
+
+The Seventh Serpent
+   Vydání: The Seventh Serpent
+   Zdroj: https://blexplorer.app/explore/stories/details/the-seventh-serpent
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/the-seventh-serpent.jpg
+
+Child of Chaos
+   Vydání: Child of Chaos
+   Zdroj: https://blexplorer.app/explore/publications/details/child-of-chaos
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/child-of-chaos.jpg
+
+Grandfather's Gift
+   Vydání: Grandfather's Gift
+   Zdroj: https://blexplorer.app/explore/publications/details/grandfathers-gift
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/grandfathers-gift.jpg
+
+Terminus
+   Společné vydání: Blood of the Emperor
+   Zdroj: https://blexplorer.app/explore/stories/details/terminus
+   Vydavatel: https://www.blacklibrary.com/the-horus-heresy/novels/blood-of-the-emperor-ebook-2021.html
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/blood-of-the-emperor.jpg
+
+Sons of the Selenar
+   Vydání: Sons of the Selenar
+   Zdroj: https://blexplorer.app/explore/publications/details/sons-of-the-selenar
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/sons-of-the-selenar.jpg
+
+Fury of Magnus
+   Vydání: Fury of Magnus
+   Zdroj: https://blexplorer.app/explore/publications/details/fury-of-magnus
+   Obálka: https://m9kozgukqfqtkjmh.public.blob.vercel-storage.com/fury-of-magnus.jpg

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f0e2">
+    <title>Moje knihovna · OpenShelf</title>
+    <meta name="description" content="OpenShelf propojuje české digitální knihkupectví, osobní knihovnu a čtenářské police.">
+    <link rel="icon" href="assets/znak.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styly.css">
+    <script defer src="js/books.js"></script>
+    <script defer src="js/pruvodci.js"></script>
+    <script defer src="js/obalky.js"></script>
+    <script defer src="js/aplikace.js"></script>
+  </head>
+  <body data-page="knihovna">
+    <a class="skip-link" href="#obsah">Přejít na obsah</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-brand" viewBox="0 0 24 24"><path d="M2.5 5.4c3.4-.5 6.2.3 9.5 2.8v12c-3.3-2.5-6.1-3.3-9.5-2.8zM21.5 5.4c-3.4-.5-6.2.3-9.5 2.8v12c3.3-2.5 6.1-3.3 9.5-2.8z"/><path d="M5.5 2.7c2.6.1 4.7.9 6.5 2.3M18.5 2.7c-2.6.1-4.7.9-6.5 2.3"/></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5c3-.9 6-.3 9 2 3-2.3 6-2.9 9-2v14c-3-.9-6-.2-9 2-3-2.2-6-2.9-9-2zM12 6.5v14"/></symbol>
+        <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 4h3v16H3zM9 4h3v16H9zM15 5l3-1 4 15-3 1z"/></symbol>
+        <symbol id="i-shelf" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v8a1 1 0 0 0 1 1h3"/></symbol>
+        <symbol id="i-shop" viewBox="0 0 24 24"><path d="M3.3 10h17.4L19 4H5zM4.5 10v10H20V10M8 20v-6h5v6M8 4l-.7 6M16 4l.7 6"/><path d="M3.3 10c0 3 4 3 4 0 0 3 4.6 3 4.6 0 0 3 4.8 3 4.8 0 0 3 4 3 4 0"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.3"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 6 8.5-6"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.7-6.2 10-6.2S22 12 22 12s-3.7 6.2-10 6.2S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+        <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.5 5.9 12 5.8c6.3 0 10 6.2 10 6.2a17 17 0 0 1-3.1 3.8M6.3 7.3A19 19 0 0 0 2 12s3.7 6.2 10 6.2c1.7 0 3.2-.4 4.5-1.1"/></symbol>
+        <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.9 8.1-2.5 5.3-5.3 2.5 2.5-5.3z"/></symbol>
+        <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-3.8-6 3.8z"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+        <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 6h5m5 0h8M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="10.5" cy="6" r="2"/><circle cx="15.5" cy="12" r="2"/><circle cx="8.5" cy="18" r="2"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+        <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+        <symbol id="i-device" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 20h20l-2-4H4z"/></symbol>
+        <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18a4.5 4.5 0 0 1-.2-9 6 6 0 0 1 11.6-.6A4.9 4.9 0 0 1 18 18z"/></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3h8l6 6v12H5zM13 3v6h6M8 14h7M8 17h5"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+        <symbol id="i-map" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="16" y="15" width="5" height="5" rx="1"/><path d="m8 6 8 9"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8"/></symbol>
+        <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-2-1 2-2a3.5 3.5 0 0 1 5 5l-3 3a3.5 3.5 0 0 1-5 0m-1 2-2 2a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0"/></symbol>
+        <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 4h15v16H4zM8 4v16M11 9h5M11 12h4"/></symbol>
+        <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5zM8.5 8v-2a3.5 3.5 0 0 1 7 0v2"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+      </defs>
+    </svg>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="index.html" aria-label="OpenShelf – úvod">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-brand"></use></svg>
+          <span>OpenShelf</span>
+        </a>
+        <nav class="main-nav" aria-label="Hlavní navigace">
+          <a href="obchod.html">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shop"></use></svg>
+            <span>E-shop</span>
+          </a>
+          <a href="knihovna.html" aria-current="page">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg>
+            <span>Moje knihovna</span>
+          </a>
+          <a href="police.html">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+            <span>Moje police</span>
+          </a>
+        </nav>
+        <a class="account" href="index.html" aria-label="Účet">
+          <span class="account-initial" aria-hidden="true">U</span>
+          <span>Účet</span>
+        </a>
+      </div>
+    </header>
+    <main class="wrap knihovna-page" id="obsah" hidden>
+      <div class="page-heading">
+        <div>
+          <h1>Moje knihovna</h1>
+          <p class="lead">Zakoupené knihy a vlastní soubory na jednom místě.</p>
+        </div>
+        <button class="btn primary" type="button" id="open-upload">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-upload"></use></svg>
+          Nahrát vlastní knihu
+        </button>
+      </div>
+      <section class="reading-feature" aria-labelledby="current-book">
+        <div class="reading-art"><span class="cover published-cover " aria-hidden="true"><img src="assets/obalky/mesto.webp" width="720" height="1021" alt="" loading="lazy" decoding="async"></span></div>
+        <div class="reading-copy">
+          <p class="eyebrow"><svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-bookmark"></use></svg> Rozečtená kniha</p>
+          <h2 id="current-book">Povídky malostranské</h2>
+          <p>Jan Neruda</p>
+          <div class="reading-progress">
+            <progress value="35" max="100" aria-label="Přečteno z knihy">35 %</progress>
+            <span>35 % přečteno</span>
+          </div>
+        </div>
+        <button type="button" class="btn on-dark" data-read="mesto">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-book"></use></svg>
+          Pokračovat ve čtení
+        </button>
+      </section>
+      <section class="collection" aria-labelledby="collection-title">
+        <div class="section-top">
+          <div class="title-with-count">
+            <h2 id="collection-title">Moje knihy</h2>
+            <span class="count" id="lib-count" aria-live="polite">296 knih</span>
+          </div>
+          <div class="field-with-icon search-field">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-search"></use></svg>
+            <input type="search" id="lib-search" aria-label="Hledat v knihovně" placeholder="Hledat v knihovně">
+          </div>
+        </div>
+        <div class="tabbar" role="group" aria-label="Výběr knih v knihovně">
+          <button class="tab" type="button" data-scope="all" aria-pressed="true">Všechny</button>
+          <button class="tab" type="button" data-scope="paid" aria-pressed="false">Zakoupené</button>
+          <button class="tab" type="button" data-scope="private" aria-pressed="false">Vlastní soubory</button>
+          <button class="tab" type="button" data-scope="offline" aria-pressed="false">Offline</button>
+        </div>
+        <details class="library-filters" id="library-filters" open>
+          <summary><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-filter"></use></svg> Podrobné filtry <span id="active-filter-count" hidden></span><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></summary>
+          <div class="library-filter-grid">
+            <label for="lib-series">Série
+              <span class="select-box"><select id="lib-series"><option value="">Všechny série</option><option value="discworld">Discworld</option><option value="horus-heresy">Horus Heresy</option><option value="none">Bez série</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            </label>
+            <label for="lib-category">Kategorie
+              <span class="select-box"><select id="lib-category"><option value="">Všechny kategorie</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            </label>
+            <label for="lib-author">Autor
+              <span class="select-box"><select id="lib-author"><option value="">Všichni autoři</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            </label>
+            <label for="lib-kind">Typ díla
+              <span class="select-box"><select id="lib-kind"><option value="">Všechny typy</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            </label>
+            <label for="lib-format">Formát souboru
+              <span class="select-box"><select id="lib-format"><option value="">Všechny formáty</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            </label>
+          </div>
+          <button type="button" class="text-btn" id="clear-detail-filters" disabled>Vymazat podrobné filtry</button>
+        </details>
+        <ul class="library-list" id="library-list">
+            <li class="library-row" data-book="mesto"><button type="button" class="row-book" data-detail="mesto"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/mesto.webp" width="720" height="1021" alt="" loading="lazy" decoding="async"></span><span><strong>Povídky malostranské</strong><small>Jan Neruda</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-bag"></use></svg><span>Zakoupeno<small>EPUB</small></span></span><span class="row-device is-offline"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-device"></use></svg>Staženo na notebooku</span><button type="button" class="btn row-action" data-detail="mesto" aria-label="Detail knihy Povídky malostranské">Detail</button></li>
+            <li class="library-row" data-book="atlas"><button type="button" class="row-book" data-detail="atlas"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/atlas.webp" width="315" height="445" alt="" loading="lazy" decoding="async"></span><span><strong>Italské listy</strong><small>Karel Čapek</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-bag"></use></svg><span>Zakoupeno<small>EPUB</small></span></span><span class="row-device "><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-cloud"></use></svg>Dostupné online</span><button type="button" class="btn row-action" data-detail="atlas" aria-label="Detail knihy Italské listy">Detail</button></li>
+            <li class="library-row" data-book="domy"><button type="button" class="row-book" data-detail="domy"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/domy.webp" width="360" height="511" alt="" loading="lazy" decoding="async"></span><span><strong>Babička</strong><small>Božena Němcová</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-bag"></use></svg><span>Zakoupeno<small>EPUB</small></span></span><span class="row-device "><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-cloud"></use></svg>Dostupné online</span><button type="button" class="btn row-action" data-detail="domy" aria-label="Detail knihy Babička">Detail</button></li>
+            <li class="library-row" data-book="zapisnik"><button type="button" class="row-book" data-detail="zapisnik"><span class="cover document-cover mini-cover" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-file"></use></svg><small>PDF</small></span><span><strong>Terénní zápisník</strong><small>Vlastní soubor</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-file"></use></svg><span>Vlastní soubor<small>PDF</small></span></span><span class="row-device "><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-cloud"></use></svg>Dostupné online</span><button type="button" class="btn row-action" data-detail="zapisnik" aria-label="Detail knihy Terénní zápisník">Detail</button></li>
+            <li class="library-row" data-book="dw-colour-of-magic"><button type="button" class="row-book" data-detail="dw-colour-of-magic"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-colour-of-magic.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>The Colour of Magic</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-colour-of-magic"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-colour-of-magic" aria-label="Detail knihy The Colour of Magic">Detail</button></li>
+            <li class="library-row" data-book="hh-n1"><button type="button" class="row-book" data-detail="hh-n1"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/hh-n1.webp" width="280" height="452" alt="" loading="lazy" decoding="async"></span><span><strong>Horus Rising</strong><small>Dan Abnett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Horus Heresy<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-hh-n1"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="hh-n1" aria-label="Detail knihy Horus Rising">Detail</button></li>
+            <li class="library-row" data-book="dw-light-fantastic"><button type="button" class="row-book" data-detail="dw-light-fantastic"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-light-fantastic.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>The Light Fantastic</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-light-fantastic"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-light-fantastic" aria-label="Detail knihy The Light Fantastic">Detail</button></li>
+            <li class="library-row" data-book="dw-equal-rites"><button type="button" class="row-book" data-detail="dw-equal-rites"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-equal-rites.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Equal Rites</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-equal-rites"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-equal-rites" aria-label="Detail knihy Equal Rites">Detail</button></li>
+            <li class="library-row" data-book="dw-mort"><button type="button" class="row-book" data-detail="dw-mort"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-mort.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Mort</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-mort"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-mort" aria-label="Detail knihy Mort">Detail</button></li>
+            <li class="library-row" data-book="dw-sourcery"><button type="button" class="row-book" data-detail="dw-sourcery"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-sourcery.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Sourcery</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-sourcery"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-sourcery" aria-label="Detail knihy Sourcery">Detail</button></li>
+            <li class="library-row" data-book="dw-wyrd-sisters"><button type="button" class="row-book" data-detail="dw-wyrd-sisters"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-wyrd-sisters.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Wyrd Sisters</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-wyrd-sisters"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-wyrd-sisters" aria-label="Detail knihy Wyrd Sisters">Detail</button></li>
+            <li class="library-row" data-book="dw-pyramids"><button type="button" class="row-book" data-detail="dw-pyramids"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-pyramids.webp" width="300" height="470" alt="" loading="lazy" decoding="async"></span><span><strong>Pyramids</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-pyramids"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-pyramids" aria-label="Detail knihy Pyramids">Detail</button></li>
+            <li class="library-row" data-book="dw-guards-guards"><button type="button" class="row-book" data-detail="dw-guards-guards"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-guards-guards.webp" width="300" height="470" alt="" loading="lazy" decoding="async"></span><span><strong>Guards! Guards!</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-guards-guards"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-guards-guards" aria-label="Detail knihy Guards! Guards!">Detail</button></li>
+            <li class="library-row" data-book="dw-eric"><button type="button" class="row-book" data-detail="dw-eric"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-eric.webp" width="300" height="470" alt="" loading="lazy" decoding="async"></span><span><strong>Eric</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Ilustrovaný román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-eric"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-eric" aria-label="Detail knihy Eric">Detail</button></li>
+            <li class="library-row" data-book="dw-moving-pictures"><button type="button" class="row-book" data-detail="dw-moving-pictures"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-moving-pictures.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Moving Pictures</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-moving-pictures"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-moving-pictures" aria-label="Detail knihy Moving Pictures">Detail</button></li>
+            <li class="library-row" data-book="dw-reaper-man"><button type="button" class="row-book" data-detail="dw-reaper-man"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-reaper-man.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Reaper Man</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-reaper-man"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-reaper-man" aria-label="Detail knihy Reaper Man">Detail</button></li>
+            <li class="library-row" data-book="dw-witches-abroad"><button type="button" class="row-book" data-detail="dw-witches-abroad"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-witches-abroad.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Witches Abroad</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-witches-abroad"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-witches-abroad" aria-label="Detail knihy Witches Abroad">Detail</button></li>
+            <li class="library-row" data-book="dw-small-gods"><button type="button" class="row-book" data-detail="dw-small-gods"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-small-gods.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Small Gods</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-small-gods"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-small-gods" aria-label="Detail knihy Small Gods">Detail</button></li>
+            <li class="library-row" data-book="dw-lords-and-ladies"><button type="button" class="row-book" data-detail="dw-lords-and-ladies"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-lords-and-ladies.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Lords and Ladies</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-lords-and-ladies"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-lords-and-ladies" aria-label="Detail knihy Lords and Ladies">Detail</button></li>
+            <li class="library-row" data-book="dw-men-at-arms"><button type="button" class="row-book" data-detail="dw-men-at-arms"><span class="cover published-cover mini-cover" aria-hidden="true"><img src="assets/obalky/dw-men-at-arms.webp" width="300" height="468" alt="" loading="lazy" decoding="async"></span><span><strong>Men at Arms</strong><small>Terry Pratchett</small></span></button><span class="row-origin"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg><span>Discworld<small>Román</small></span></span><a class="row-device shelf-shortcut" href="police.html#kniha-dw-men-at-arms"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg> Najít na polici</a><button type="button" class="btn row-action" data-detail="dw-men-at-arms" aria-label="Detail knihy Men at Arms">Detail</button></li>
+          </ul>
+        <div class="more-results" id="more-results" hidden>
+          <span class="count" id="visible-count"></span>
+          <button type="button" class="btn" id="show-more">Zobrazit další knihy</button>
+        </div>
+        <div id="library-empty" class="empty" hidden>
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg>
+          <h3>Tomuto výběru neodpovídá žádná kniha</h3>
+          <button type="button" id="library-reset" class="btn">Zobrazit všechny knihy</button>
+        </div>
+      </section>
+    </main>
+    <noscript><p class="wrap">Pro přístup ke čtenářskému účtu povolte JavaScript.</p></noscript>
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-brand">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-brand"></use></svg>
+          © 2026 OpenShelf
+        </span>
+        <nav aria-label="Navigace v zápatí">
+          <a href="assets/zdroje.txt">Zdroje</a>
+          <a href="obchod.html">E-shop</a>
+          <a href="knihovna.html">Moje knihovna</a>
+          <a href="police.html">Moje police</a>
+        </nav>
+      </div>
+    </footer>
+    <dialog id="book-dialog" class="dialog " aria-labelledby="book-dialog-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="book-dialog-title">Detail knihy</h2>
+          <button class="icon-btn close-dialog" type="button" aria-label="Zavřít">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <div id="book-body"></div>
+      </div>
+    </dialog>
+    <dialog id="reader-dialog" class="dialog reader-dialog" aria-labelledby="reader-dialog-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="reader-dialog-title">Ukázka četby</h2>
+          <button class="icon-btn close-dialog" type="button" aria-label="Zavřít">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <article class="reader-text" id="reader-body"></article>
+      </div>
+    </dialog>
+    <dialog id="upload-dialog" class="dialog " aria-labelledby="upload-dialog-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="upload-dialog-title">Přidat vlastní knihu</h2>
+          <button class="icon-btn close-dialog" type="button" aria-label="Zavřít">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <p class="muted">Vyberte soubor EPUB nebo PDF. Ukázka si v tomto prohlížeči zapamatuje jeho název a formát. Obsah souboru zůstává u vás.</p>
+        <form id="upload-form">
+          <label for="upload-file">Soubor knihy</label>
+          <input id="upload-file" type="file" accept=".epub,.pdf" required>
+          <label for="upload-title">Název v knihovně</label>
+          <input id="upload-title" maxlength="100" required>
+          <p class="form-error" id="upload-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-plus"></use></svg>
+            Přidat do knihovny
+          </button>
+        </form>
+      </div>
+    </dialog>
+    <p class="toast" id="oznameni" role="status" aria-atomic="true"></p>
+  </body>
+</html>

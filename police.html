@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f0e2">
+    <title>Moje police · OpenShelf</title>
+    <meta name="description" content="OpenShelf propojuje české digitální knihkupectví, osobní knihovnu a čtenářské police.">
+    <link rel="icon" href="assets/znak.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styly.css">
+    <script defer src="js/books.js"></script>
+    <script defer src="js/pruvodci.js"></script>
+    <script defer src="js/obalky.js"></script>
+    <script defer src="js/aplikace.js"></script>
+    <script defer src="js/skupiny.js"></script>
+    <script defer src="js/police-json.js"></script>
+    <script defer src="js/meritko.js"></script>
+    <script defer src="js/trasy.js"></script>
+    <script defer src="js/police.js"></script>
+  </head>
+  <body data-page="police">
+    <a class="skip-link" href="#obsah">Přejít na obsah</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-brand" viewBox="0 0 24 24"><path d="M2.5 5.4c3.4-.5 6.2.3 9.5 2.8v12c-3.3-2.5-6.1-3.3-9.5-2.8zM21.5 5.4c-3.4-.5-6.2.3-9.5 2.8v12c3.3-2.5 6.1-3.3 9.5-2.8z"/><path d="M5.5 2.7c2.6.1 4.7.9 6.5 2.3M18.5 2.7c-2.6.1-4.7.9-6.5 2.3"/></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5c3-.9 6-.3 9 2 3-2.3 6-2.9 9-2v14c-3-.9-6-.2-9 2-3-2.2-6-2.9-9-2zM12 6.5v14"/></symbol>
+        <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 4h3v16H3zM9 4h3v16H9zM15 5l3-1 4 15-3 1z"/></symbol>
+        <symbol id="i-shelf" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v8a1 1 0 0 0 1 1h3"/></symbol>
+        <symbol id="i-shop" viewBox="0 0 24 24"><path d="M3.3 10h17.4L19 4H5zM4.5 10v10H20V10M8 20v-6h5v6M8 4l-.7 6M16 4l.7 6"/><path d="M3.3 10c0 3 4 3 4 0 0 3 4.6 3 4.6 0 0 3 4.8 3 4.8 0 0 3 4 3 4 0"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.3"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 6 8.5-6"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.7-6.2 10-6.2S22 12 22 12s-3.7 6.2-10 6.2S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+        <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.5 5.9 12 5.8c6.3 0 10 6.2 10 6.2a17 17 0 0 1-3.1 3.8M6.3 7.3A19 19 0 0 0 2 12s3.7 6.2 10 6.2c1.7 0 3.2-.4 4.5-1.1"/></symbol>
+        <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.9 8.1-2.5 5.3-5.3 2.5 2.5-5.3z"/></symbol>
+        <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-3.8-6 3.8z"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+        <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 6h5m5 0h8M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="10.5" cy="6" r="2"/><circle cx="15.5" cy="12" r="2"/><circle cx="8.5" cy="18" r="2"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+        <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+        <symbol id="i-device" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 20h20l-2-4H4z"/></symbol>
+        <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18a4.5 4.5 0 0 1-.2-9 6 6 0 0 1 11.6-.6A4.9 4.9 0 0 1 18 18z"/></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 3h8l6 6v12H5zM13 3v6h6M8 14h7M8 17h5"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+        <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15.1 15.1 5.6 5.6M7.2 10h5.6M10 7.2v5.6"/></symbol>
+        <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15.1 15.1 5.6 5.6M7.2 10h5.6"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+        <symbol id="i-pencil" viewBox="0 0 24 24"><path d="m14.5 5.5 4 4M4 20l4.8-1 11-11a1.8 1.8 0 0 0 0-2.5l-1.3-1.3a1.8 1.8 0 0 0-2.5 0l-11 11z"/></symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3.5 6.5h17M9 6.5V4.8c0-.7.5-1.3 1.3-1.3h3.4c.8 0 1.3.6 1.3 1.3v1.7M6 6.5l.8 12.3c.1 1 .8 1.7 1.8 1.7h6.8c1 0 1.7-.7 1.8-1.7L18 6.5M10 10v7m4-7v7"/></symbol>
+        <symbol id="i-map" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="16" y="15" width="5" height="5" rx="1"/><path d="m8 6 8 9"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8"/></symbol>
+        <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-2-1 2-2a3.5 3.5 0 0 1 5 5l-3 3a3.5 3.5 0 0 1-5 0m-1 2-2 2a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0"/></symbol>
+        <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 4h15v16H4zM8 4v16M11 9h5M11 12h4"/></symbol>
+        <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5zM8.5 8v-2a3.5 3.5 0 0 1 7 0v2"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+      </defs>
+    </svg>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="index.html" aria-label="OpenShelf – úvod">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-brand"></use></svg>
+          <span>OpenShelf</span>
+        </a>
+        <nav class="main-nav" aria-label="Hlavní navigace">
+          <a href="obchod.html">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shop"></use></svg>
+            <span>E-shop</span>
+          </a>
+          <a href="knihovna.html">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-library"></use></svg>
+            <span>Moje knihovna</span>
+          </a>
+          <a href="police.html" aria-current="page">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+            <span>Moje police</span>
+          </a>
+        </nav>
+        <a class="account" href="index.html" aria-label="Účet">
+          <span class="account-initial" aria-hidden="true">U</span>
+          <span>Účet</span>
+        </a>
+      </div>
+    </header>
+    <main class="wrap police-page" id="obsah" hidden>
+      <div class="page-heading">
+        <div>
+          <h1>Moje police</h1>
+          <p class="lead">Rozmístěte knihy v prostoru a spojte ty, které k sobě patří.</p>
+        </div>
+        <button type="button" id="new-shelf" class="btn" aria-haspopup="dialog" aria-controls="shelf-new">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-plus"></use></svg>
+          Nová police
+        </button>
+      </div>
+      <div class="shelf-layout" id="shelf-workspace">
+        <aside class="shelves-aside" aria-label="Výběr police">
+          <h2>Seznam polic</h2>
+          <div class="shelf-switcher" id="shelf-switcher">
+            <button type="button" data-shelf="mesto-v-literature" aria-pressed="true">
+              <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+              Město v literatuře
+            </button>
+            <button type="button" data-shelf="na-pozdeji" aria-pressed="false">
+              <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+              Na později
+            </button>
+            <button type="button" data-shelf="discworld" aria-pressed="false">
+              <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+              Discworld
+            </button>
+            <button type="button" data-shelf="horus-heresy" aria-pressed="false">
+              <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+              Horus Heresy
+            </button>
+          </div>
+        </aside>
+        <section class="board-section" aria-labelledby="shelf-title">
+          <div class="board-heading">
+            <div class="board-title">
+              <div class="shelf-name-line">
+                <h2 id="shelf-title">Město v literatuře</h2>
+                <button type="button" class="icon-btn" id="rename-shelf" aria-label="Přejmenovat polici" title="Přejmenovat polici" aria-haspopup="dialog" aria-controls="shelf-new">
+                  <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-pencil"></use></svg>
+                </button>
+              </div>
+              <p class="board-count" id="board-count" aria-live="polite">4 knihy · 2 propojení</p>
+            </div>
+            <div class="board-actions">
+              <button type="button" class="btn btn-small" id="export-shelf" title="Stáhnout polici jako soubor JSON"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-download"></use></svg> Sdílet polici</button>
+              <button type="button" class="btn btn-small" data-import-shelf aria-haspopup="dialog" aria-controls="shelf-import"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-upload"></use></svg> Nahrát polici</button>
+              <button type="button" class="btn btn-small" id="remove-shelf" aria-haspopup="dialog" aria-controls="shelf-remove">
+                <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-trash"></use></svg>
+                Odebrat polici
+              </button>
+              <button type="button" class="btn primary btn-small" id="shelf-add-book">
+                <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-plus"></use></svg>
+                Přidat knihu
+              </button>
+            </div>
+          </div>
+          <div class="canvas-bar">
+            <div class="view-switch" role="group" aria-label="Zobrazení police">
+              <button type="button" data-view="map" aria-pressed="true">
+                <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-map"></use></svg>
+                Mapa
+              </button>
+              <button type="button" data-view="list" aria-pressed="false">
+                <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-list"></use></svg>
+                Seznam
+              </button>
+            </div>
+            <p class="route-hint" id="route-hint">Trasu upravíte kliknutím na spojnici.</p>
+          </div>
+          <div class="guide-tools" id="guide-tools">
+            <label for="guide-jump">Přejít na titul</label>
+            <span class="select-box"><select id="guide-jump"><option value="p-domy">Babička</option><option value="p-atlas">Italské listy</option><option value="p-mesto">Povídky malostranské</option><option value="p-zapisnik">Terénní zápisník</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span>
+            <button type="button" class="btn btn-small group-control" id="manage-groups" aria-haspopup="dialog" aria-controls="group-manager"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-grid"></use></svg> Skupiny</button>
+          </div>
+          <div class="draw-tip" id="draw-tip" hidden><span role="status">Tažením na mapě vyznačte oblast skupiny.</span><button type="button" class="text-btn" id="cancel-draw">Zrušit výběr</button></div>
+          <div class="route-editor" id="route-editor" role="group" aria-label="Úprava trasy propojení" hidden>
+            <strong id="route-title"></strong>
+            <div class="route-actions">
+              <button type="button" class="btn btn-small" id="add-bend"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-plus"></use></svg>Přidat bod zlomu</button>
+              <button type="button" class="btn btn-small" id="remove-bend" disabled>Odebrat bod</button>
+              <button type="button" class="text-btn" id="finish-route">Hotovo</button>
+            </div>
+            <p id="route-help">Kliknutím na úsek vložíte bod zlomu. Bod můžete přesunout tažením nebo klávesami se šipkami.</p>
+          </div>
+          <div class="map-area">
+            <div class="map-frame" id="map-frame">
+              <div class="board-scroll" id="board-scroll" tabindex="0" role="region" aria-label="Mapa police" aria-describedby="map-instructions">
+                <div class="map-stage">
+                  <div class="map-canvas" id="map-canvas">
+                    <div id="guide-regions"></div>
+                    <div id="group-marquee" class="group-marquee" hidden></div>
+                    <svg class="map-lines" width="100%" height="100%" aria-hidden="true" focusable="false">
+                      <defs>
+                        <marker id="arrow-tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+                          <path d="M1 1l6 3-6 3" class="edge-arrow" fill="none" stroke-width="1.6" stroke-linejoin="round"/>
+                        </marker>
+                        <marker id="secondary-tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l6 3-6 3" fill="none" stroke="#38617a" stroke-width="1.7"/></marker>
+                        <marker id="tertiary-tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l6 3-6 3" fill="none" stroke="#59734a" stroke-width="1.7"/></marker>
+                      </defs>
+                      <g id="edge-layer">
+                        <line x1="25%" y1="30%" x2="46%" y2="27%" class="edge-arrow" marker-end="url(#arrow-tip)"/>
+                        <line x1="59%" y1="39%" x2="72%" y2="59%" class="edge-line"/>
+                      </g>
+                    </svg>
+                    <div id="map-nodes">
+                      <div class="map-item" style="left:18%;top:31%"><button type="button" class="map-node" data-node="p-mesto" aria-label="Povídky malostranské" title="Povídky malostranské" aria-pressed="true"><span class="cover published-cover " aria-hidden="true"><img src="assets/obalky/mesto.webp" width="720" height="1021" alt="" loading="lazy" decoding="async"></span><strong>Povídky malostranské</strong></button><label class="read-mark" title="Přečteno – Povídky malostranské"><input type="checkbox" data-read-book="mesto" aria-label="Přečteno – Povídky malostranské"></label></div>
+                      <div class="map-item" style="left:55%;top:26%"><button type="button" class="map-node" data-node="p-atlas" aria-label="Italské listy" title="Italské listy" aria-pressed="false"><span class="cover published-cover " aria-hidden="true"><img src="assets/obalky/atlas.webp" width="315" height="445" alt="" loading="lazy" decoding="async"></span><strong>Italské listy</strong></button><label class="read-mark" title="Přečteno – Italské listy"><input type="checkbox" data-read-book="atlas" aria-label="Přečteno – Italské listy"></label></div>
+                      <div class="map-item" style="left:77%;top:72%"><button type="button" class="map-node" data-node="p-domy" aria-label="Babička" title="Babička" aria-pressed="false"><span class="cover published-cover " aria-hidden="true"><img src="assets/obalky/domy.webp" width="360" height="511" alt="" loading="lazy" decoding="async"></span><strong>Babička</strong></button><label class="read-mark" title="Přečteno – Babička"><input type="checkbox" data-read-book="domy" aria-label="Přečteno – Babička"></label></div>
+                      <div class="map-item" style="left:27%;top:76%"><button type="button" class="map-node" data-node="p-zapisnik" aria-label="Terénní zápisník" title="Terénní zápisník" aria-pressed="false"><span class="cover document-cover " aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-file"></use></svg><small>PDF</small></span><strong>Terénní zápisník</strong></button><label class="read-mark" title="Přečteno – Terénní zápisník"><input type="checkbox" data-read-book="zapisnik" aria-label="Přečteno – Terénní zápisník"></label></div>
+                    </div>
+                    <div id="route-handles"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="visually-hidden" id="map-instructions">Měřítko změníte kolečkem myši, sevřením nebo roztažením dvou prstů nebo tlačítky s lupou. Mapu posunete tažením po volné ploše.</p>
+              <div class="map-zoom" role="group" aria-label="Měřítko mapy">
+                <button type="button" class="icon-btn" id="zoom-out" aria-label="Oddálit mapu" title="Oddálit mapu" aria-controls="board-scroll"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-zoom-out"></use></svg></button>
+                <output id="zoom-level" aria-label="Aktuální měřítko" aria-live="off">100 %</output>
+                <button type="button" class="icon-btn" id="zoom-in" aria-label="Přiblížit mapu" title="Přiblížit mapu" aria-controls="board-scroll"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-zoom-in"></use></svg></button>
+              </div>
+            </div>
+            <div id="board-empty" class="empty board-empty" hidden>
+              <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+              <h3>Police je zatím prázdná</h3>
+              <p>Přidejte na ni první knihu ze své knihovny.</p>
+              <button type="button" class="btn" data-open-picker>Vybrat knihu</button>
+            </div>
+          </div>
+          <div class="map-list" id="map-list" hidden></div>
+          <div class="map-legend" id="map-legend" role="group" aria-label="Legenda propojení">
+            <span><i class="legend-arrow" aria-hidden="true"></i> Hlavní pořadí četby</span>
+            <span><i class="legend-secondary" aria-hidden="true"></i> Vedlejší návaznost</span>
+            <span><i class="legend-tertiary" aria-hidden="true"></i> Volná návaznost</span>
+            <span><i class="legend-related" aria-hidden="true"></i> Vedlejší souvislost</span>
+            <span><i class="legend-line" aria-hidden="true"></i> Společné téma</span>
+          </div>
+        </section>
+        <aside class="book-panel" aria-label="Vybraná kniha">
+          <h2>Vybraná kniha</h2>
+          <div id="selected-book"><div class="panel-summary"><span class="cover published-cover panel-cover" aria-hidden="true"><img src="assets/obalky/mesto.webp" width="720" height="1021" alt="" loading="lazy" decoding="async"></span><div><h3>Povídky malostranské</h3><p>Jan Neruda</p></div></div><div class="panel-divider"><h4>Propojení</h4><ul class="panel-links"><li><button type="button" class="text-btn" data-follow="p-atlas">Následuje „Italské listy“.</button></li></ul></div><details class="panel-details panel-divider"><summary>Upravit propojení</summary><form id="connection-form"><label for="connection-target">Druhá kniha</label><span class="select-box"><select id="connection-target"><option value="p-atlas">Italské listy</option><option value="p-domy">Babička</option><option value="p-zapisnik">Terénní zápisník</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span><label for="connection-type">Typ propojení</label><span class="select-box"><select id="connection-type"><optgroup label="Šipky od vybrané knihy"><option value="arrow">Hlavní pořadí četby</option><option value="secondary">Vedlejší návaznost</option><option value="tertiary">Volná návaznost</option></optgroup><optgroup label="Čáry bez směru"><option value="related">Vedlejší souvislost</option><option value="line">Společné téma</option></optgroup><option value="remove">Odstranit propojení</option></select><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-chevron"></use></svg></span><button type="submit" class="btn">Uložit propojení</button></form></details><details class="panel-details panel-divider"><summary>Upravit umístění</summary><form id="position-form"><label for="position-x">Vodorovná poloha</label><input id="position-x" type="range" min="11" max="89" step="1" value="18"><label for="position-y">Svislá poloha</label><input id="position-y" type="range" min="19" max="81" step="1" value="31"></form></details><div class="panel-actions panel-divider"><a class="text-btn" href="knihovna.html#kniha-mesto">Detail v knihovně</a><button type="button" class="text-btn" id="remove-place">Odebrat z police</button></div></div>
+        </aside>
+      </div>
+      <section id="no-shelves" class="empty" aria-labelledby="no-shelves-title" hidden>
+        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-shelf"></use></svg>
+        <h2 id="no-shelves-title">Zatím nemáte žádné police</h2>
+        <button type="button" class="btn primary" id="first-shelf" aria-haspopup="dialog" aria-controls="shelf-new">
+          <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-plus"></use></svg>
+          Vytvořit první polici
+        </button>
+        <button type="button" class="btn btn-small" data-import-shelf aria-haspopup="dialog" aria-controls="shelf-import"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-upload"></use></svg> Nahrát polici</button>
+      </section>
+    </main>
+    <noscript><p class="wrap">Pro přístup ke čtenářskému účtu povolte JavaScript.</p></noscript>
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-brand">
+          <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-brand"></use></svg>
+          © 2026 OpenShelf
+        </span>
+        <nav aria-label="Navigace v zápatí">
+          <a href="assets/zdroje.txt">Zdroje</a>
+          <a href="obchod.html">E-shop</a>
+          <a href="knihovna.html">Moje knihovna</a>
+          <a href="police.html">Moje police</a>
+        </nav>
+      </div>
+    </footer>
+    <dialog id="group-manager" class="dialog" aria-labelledby="groups-heading">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="groups-heading">Skupiny knih</h2>
+          <button type="button" class="icon-btn close-dialog" aria-label="Zavřít"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"></use></svg></button>
+        </div>
+        <div id="shelf-groups-list" class="shelf-groups-list"></div>
+        <button type="button" class="btn primary" id="new-group"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"></use></svg> Nová skupina</button>
+      </div>
+    </dialog>
+    <dialog id="group-editor" class="dialog" aria-labelledby="group-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="group-title">Nová skupina</h2>
+          <button type="button" class="icon-btn close-dialog" aria-label="Zavřít"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"></use></svg></button>
+        </div>
+        <form id="group-form">
+          <label for="group-name">Název skupiny</label>
+          <input id="group-name" required maxlength="60" aria-describedby="group-error">
+          <fieldset class="group-members">
+            <legend>Knihy ve skupině</legend>
+            <label for="group-search" class="visually-hidden">Hledat mezi knihami na polici</label>
+            <input id="group-search" type="search" placeholder="Hledat na této polici">
+            <div class="group-checklist" id="group-members"></div>
+            <p class="muted" id="group-search-empty" hidden>Žádný odpovídající titul.</p>
+            <div class="group-select-tools"><span id="group-member-count" role="status"></span><button type="button" class="text-btn" id="draw-group">Vymezit na mapě</button></div>
+          </fieldset>
+          <p class="form-error" id="group-error" role="alert" hidden></p>
+          <div class="detail-actions group-actions">
+            <button type="submit" class="btn primary">Uložit skupinu</button>
+            <button type="button" id="delete-group" class="text-btn" hidden>Odebrat skupinu</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+    <dialog id="shelf-add" class="dialog " aria-labelledby="shelf-add-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="shelf-add-title">Přidat knihu na polici</h2>
+          <button class="icon-btn close-dialog" type="button" aria-label="Zavřít">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <label for="picker-search">Hledat v knihovně</label>
+        <input type="search" id="picker-search" placeholder="Název, autor nebo série">
+        <div class="picker-list" id="book-picker"></div>
+      </div>
+    </dialog>
+    <dialog id="shelf-import" class="dialog" aria-labelledby="shelf-import-title" aria-describedby="shelf-import-description">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="shelf-import-title">Nahrát polici</h2>
+          <button type="button" class="icon-btn close-dialog" aria-label="Zavřít"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg></button>
+        </div>
+        <p class="muted" id="shelf-import-description">Ze souboru JSON vznikne nová police se stejným rozmístěním knih, propojeními a skupinami. Přenášejí se jen údaje o knihách.</p>
+        <form id="shelf-import-form">
+          <label for="shelf-json-file">Soubor police (.json)</label>
+          <input type="file" id="shelf-json-file" accept=".json,application/json" required aria-describedby="shelf-import-error">
+          <p class="form-error" id="shelf-import-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary" id="confirm-shelf-import">Nahrát jako novou polici</button>
+        </form>
+      </div>
+    </dialog>
+    <dialog id="shelf-new" class="dialog " aria-labelledby="shelf-new-title">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="shelf-new-title">Nová police</h2>
+          <button class="icon-btn close-dialog" type="button" aria-label="Zavřít">
+            <svg class="icon " aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <form id="new-shelf-form">
+          <label for="shelf-name">Název police</label>
+          <input id="shelf-name" required maxlength="45" aria-describedby="shelf-error" placeholder="Například Prázdninové čtení">
+          <p class="form-error" id="shelf-error" role="alert" hidden></p>
+          <button type="submit" class="btn primary" id="save-shelf-name">Vytvořit polici</button>
+        </form>
+      </div>
+    </dialog>
+    <dialog id="shelf-remove" class="dialog" aria-labelledby="shelf-remove-title" aria-describedby="shelf-remove-description">
+      <div class="dialog-content">
+        <div class="dialog-top">
+          <h2 id="shelf-remove-title">Odebrat polici?</h2>
+        </div>
+        <p id="shelf-remove-description">Odeberete polici „<strong id="shelf-remove-name"></strong>“ včetně rozmístění a propojení knih. Knihy zůstanou ve vaší knihovně.</p>
+        <div class="detail-actions">
+          <button type="button" class="btn close-dialog" autofocus>Zrušit</button>
+          <button type="button" class="btn primary" id="confirm-shelf-remove">Odebrat polici</button>
+        </div>
+      </div>
+    </dialog>
+    <p class="toast" id="oznameni" role="status" aria-atomic="true"></p>
+  </body>
+</html>
